@@ -13,6 +13,8 @@ import csv
 import io
 import json
 import os
+import time
+import urllib.error
 import urllib.request
 from dataclasses import dataclass
 from pathlib import Path
@@ -49,19 +51,31 @@ LEAGUES: dict[str, League] = {
 }
 
 
-def fetch(url: str, dest: Path, force: bool = False) -> Path:
+def fetch(url: str, dest: Path, force: bool = False, retries: int = 4) -> Path:
     """Download ``url`` to ``dest`` unless it is already cached; return ``dest``.
 
-    The file is written to a temporary name first and renamed, so an interrupted
-    download never leaves a truncated file that later reads would trust.
+    Network errors (connection resets, timeouts) are retried up to ``retries`` times with
+    growing pauses; an HTTP 404 is not retried. The file is written to a temporary name
+    first and renamed, so an interrupted download never leaves a truncated file that later
+    reads would trust.
     """
     dest = Path(dest)
     if dest.exists() and not force:
         return dest
     dest.parent.mkdir(parents=True, exist_ok=True)
     req = urllib.request.Request(url, headers={"User-Agent": "passnet-si507/1.0"})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        data = resp.read()
+    for attempt in range(retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                data = resp.read()
+            break
+        except urllib.error.HTTPError as e:
+            if e.code == 404 or attempt == retries:
+                raise
+        except (urllib.error.URLError, ConnectionError, TimeoutError, OSError):
+            if attempt == retries:
+                raise
+        time.sleep(1.5 * 2 ** attempt)
     tmp = dest.with_suffix(dest.suffix + ".part")
     tmp.write_bytes(data)
     os.replace(tmp, dest)

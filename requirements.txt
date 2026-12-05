@@ -1,5 +1,6 @@
 networkx>=3.3
 pytest>=8.0
-streamlit>=1.40
+streamlit>=1.50
 matplotlib>=3.8
 pandas>=2.2
+plotly>=5.20
