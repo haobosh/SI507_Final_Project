@@ -1,0 +1,294 @@
+winner_prob,competition,date,home,hg,ag,away,match_id
+0.029,La Liga 2016/2017,2016-09-10,Barcelona,1,2,Deportivo Alavés,266669
+0.033,La Liga 2010/2011,2010-09-11,Barcelona,0,2,Hércules,69287
+0.039,La Liga 2014/2015,2015-02-21,Barcelona,0,1,Málaga,266148
+0.048,La Liga 2013/2014,2014-02-01,Barcelona,2,3,Valencia,266613
+0.049,La Liga 2014/2015,2014-11-01,Barcelona,0,1,Celta Vigo,267301
+0.055,La Liga 2019/2020,2020-07-16,Barcelona,1,2,Osasuna,303634
+0.057,La Liga 2015/2016,2016-05-08,Levante UD,2,1,Atlético Madrid,3825860
+0.057,La Liga 2020/2021,2021-04-29,Barcelona,1,2,Granada,3773586
+0.059,La Liga 2015/2016,2016-04-17,Barcelona,1,2,Valencia,266557
+0.068,La Liga 2013/2014,2014-03-08,Real Valladolid,1,0,Barcelona,266603
+0.069,La Liga 2011/2012,2011-11-26,Getafe,1,0,Barcelona,69315
+0.074,Ligue 1 2022/2023,2023-04-30,Paris Saint-Germain,1,3,Lorient,3837963
+0.076,1. Bundesliga 2015/2016,2015-09-12,Bayer Leverkusen,0,1,Darmstadt 98,3890288
+0.076,La Liga 2018/2019,2018-11-11,Barcelona,3,4,Real Betis,16056
+0.077,La Liga 2016/2017,2017-03-12,RC Deportivo La Coruña,2,1,Barcelona,267660
+0.08,La Liga 2008/2009,2009-02-21,Barcelona,1,2,Espanyol,69139
+0.082,Serie A 2015/2016,2015-08-23,Juventus,0,1,Udinese,3878548
+0.084,Premier League 2015/2016,2015-09-19,Manchester City,1,2,West Ham United,3754077
+0.087,La Liga 2018/2019,2018-09-26,Leganés,2,1,Barcelona,15998
+0.088,Ligue 1 2022/2023,2023-06-03,Paris Saint-Germain,2,3,Clermont Foot,3838017
+0.089,La Liga 2020/2021,2021-05-16,Barcelona,1,2,Celta Vigo,3773457
+0.089,Premier League 2015/2016,2015-08-09,Arsenal,0,2,West Ham United,3754141
+0.09,La Liga 2012/2013,2013-01-19,Real Sociedad,3,2,Barcelona,70287
+0.092,La Liga 2013/2014,2014-04-12,Granada,1,0,Barcelona,267138
+0.092,Ligue 1 2015/2016,2016-03-20,Paris Saint-Germain,0,2,AS Monaco,3901193
+0.102,La Liga 2011/2012,2012-02-11,Osasuna,3,2,Barcelona,69336
+0.102,La Liga 2014/2015,2015-01-04,Real Sociedad,1,0,Barcelona,266240
+0.102,Premier League 2015/2016,2015-08-29,Chelsea,1,2,Crystal Palace,3754083
+0.103,La Liga 2019/2020,2019-09-21,Granada,2,0,Barcelona,303666
+0.103,Premier League 2015/2016,2016-03-02,Arsenal,1,2,Swansea City,3753976
+0.106,Premier League 2015/2016,2015-08-29,Liverpool,0,3,West Ham United,3753984
+0.108,Premier League 2015/2016,2015-12-05,Chelsea,0,1,AFC Bournemouth,3754073
+0.109,Ligue 1 2015/2016,2016-01-23,Lille,1,3,Troyes,3900593
+0.11,La Liga 2016/2017,2017-04-08,Málaga,2,0,Barcelona,267590
+0.113,Ligue 1 2015/2016,2015-09-27,Olympique de Marseille,1,2,Angers,3829491
+0.113,Premier League 2015/2016,2015-12-13,Tottenham Hotspur,1,2,Newcastle United,3754276
+0.114,La Liga 2019/2020,2019-11-02,Levante UD,3,1,Barcelona,303504
+0.117,La Liga 2005/2006,2006-02-05,Barcelona,1,3,Atlético Madrid,68350
+0.117,La Liga 2020/2021,2020-12-05,Cádiz,2,1,Barcelona,3773428
+0.121,La Liga 2013/2014,2014-02-22,Real Sociedad,3,1,Barcelona,265837
+0.123,Premier League 2015/2016,2015-12-19,Manchester United,1,2,Norwich City,3754044
+0.126,La Liga 2015/2016,2016-03-19,Sporting Gijón,2,1,Atlético Madrid,3825907
+0.127,Premier League 2015/2016,2016-05-07,West Ham United,1,4,Swansea City,3754158
+0.128,La Liga 2010/2011,2011-04-30,Real Sociedad,2,1,Barcelona,69246
+0.131,Serie A 2015/2016,2015-12-06,Bologna,3,2,Napoli,3879645
+0.136,Serie A 2015/2016,2015-11-29,AS Roma,0,2,Atalanta,3879632
+0.139,Serie A 2015/2016,2016-01-06,AC Milan,0,1,Bologna,3879674
+0.14,1. Bundesliga 2015/2016,2016-03-02,Bayer Leverkusen,1,4,Werder Bremen,3890472
+0.14,La Liga 2008/2009,2008-08-31,CD Numancia de Soria,1,0,Barcelona,69147
+0.14,Premier League 2015/2016,2016-02-13,Everton,0,1,West Bromwich Albion,3754350
+0.14,Serie A 2015/2016,2016-04-03,Udinese,3,1,Napoli,3879803
+0.142,Ligue 1 2015/2016,2015-12-05,Lyon,0,2,Angers,3900545
+0.143,Ligue 1 2022/2023,2023-04-02,Paris Saint-Germain,0,1,Lyon,3837928
+0.145,1. Bundesliga 2015/2016,2015-11-07,Bayer Leverkusen,1,2,FC Köln,3890359
+0.145,Ligue 1 2015/2016,2015-08-22,Lyon,1,2,Rennes,3829435
+0.147,Premier League 2015/2016,2015-11-23,Crystal Palace,0,1,Sunderland,3753979
+0.149,Serie A 2015/2016,2015-11-29,Genoa,1,2,Carpi,3879634
+0.15,Ligue 1 2015/2016,2015-11-27,Lyon,2,4,Montpellier,3900520
+0.15,Premier League 2015/2016,2015-11-21,West Bromwich Albion,2,1,Arsenal,3754301
+0.151,Ligue 1 2021/2022,2022-02-19,Nantes,3,1,Paris Saint-Germain,3802839
+0.151,Ligue 1 2022/2023,2023-03-19,Paris Saint-Germain,0,2,Rennes,3837918
+0.153,La Liga 2015/2016,2016-04-09,Real Sociedad,1,0,Barcelona,266664
+0.153,Premier League 2015/2016,2015-11-21,Southampton,0,1,Stoke City,3754247
+0.156,La Liga 2015/2016,2016-04-21,Real Sociedad,1,2,Getafe,3825841
+0.156,Serie A 2015/2016,2016-01-10,Inter Milan,0,1,Sassuolo,3879681
+0.157,La Liga 2007/2008,2007-11-10,Getafe,2,0,Barcelona,69178
+0.157,Ligue 1 2015/2016,2015-08-08,Olympique de Marseille,0,1,Stade Malherbe Caen,3829414
+0.157,Serie A 2015/2016,2016-02-13,Empoli,1,2,Frosinone,3879740
+0.157,Serie A 2015/2016,2016-05-08,Hellas Verona,2,1,Juventus,3879864
+0.159,La Liga 2015/2016,2015-09-23,Celta Vigo,4,1,Barcelona,266467
+0.16,La Liga 2015/2016,2016-03-05,Villarreal,0,1,Las Palmas,3825805
+0.161,La Liga 2007/2008,2008-05-11,Barcelona,2,3,Mallorca,68366
+0.166,Premier League 2015/2016,2016-02-06,Manchester City,1,3,Leicester City,3754290
+0.17,Ligue 1 2015/2016,2016-02-13,Gazélec Ajaccio,2,3,Troyes,3900633
+0.171,Premier League 2015/2016,2015-12-06,Newcastle United,2,0,Liverpool,3754143
+0.172,Ligue 1 2015/2016,2015-09-20,AS Monaco,2,3,Lorient,3829469
+0.173,Serie A 2015/2016,2015-12-20,Torino,0,1,Udinese,3879658
+0.176,La Liga 2015/2016,2016-04-03,Sevilla,1,2,Real Sociedad,3825823
+0.177,Ligue 1 2015/2016,2015-08-09,Bordeaux,1,2,Stade de Reims,3829420
+0.177,Ligue 1 2021/2022,2021-10-03,Rennes,2,0,Paris Saint-Germain,3802809
+0.177,Premier League 2015/2016,2015-11-08,Liverpool,1,2,Crystal Palace,3754351
+0.178,Ligue 1 2022/2023,2023-01-15,Rennes,1,0,Paris Saint-Germain,3837827
+0.179,Premier League 2015/2016,2016-01-24,Everton,1,2,Swansea City,3754163
+0.179,Serie A 2015/2016,2016-02-07,Torino,1,2,Chievo,3879732
+0.18,La Liga 2015/2016,2016-03-19,Real Sociedad,0,1,Las Palmas,3825818
+0.181,Ligue 1 2015/2016,2015-09-27,Saint-Étienne,1,4,OGC Nice,3829490
+0.181,Premier League 2015/2016,2015-11-21,Manchester City,1,4,Liverpool,3754208
+0.183,Serie A 2015/2016,2016-02-29,Lazio,0,2,Sassuolo,3879766
+0.186,La Liga 2015/2016,2015-12-20,Málaga,1,0,Atlético Madrid,3825701
+0.186,La Liga 2015/2016,2016-04-02,Barcelona,1,2,Real Madrid,267533
+0.186,Ligue 1 2015/2016,2015-08-08,Montpellier,0,2,Angers,3829419
+0.186,Ligue 1 2015/2016,2016-01-30,Bastia,1,0,Lyon,3900605
+0.188,Ligue 1 2015/2016,2016-02-26,OGC Nice,0,2,Bastia,3901153
+0.188,Premier League 2015/2016,2015-12-05,Stoke City,2,0,Manchester City,3754135
+0.19,Serie A 2015/2016,2016-04-25,Hellas Verona,2,1,AC Milan,3879846
+0.191,La Liga 2011/2012,2012-04-21,Barcelona,1,2,Real Madrid,69324
+0.191,Premier League 2015/2016,2016-02-13,Sunderland,2,1,Manchester United,3754031
+0.191,Serie A 2015/2016,2015-10-28,Sassuolo,1,0,Juventus,3879591
+0.192,Ligue 1 2015/2016,2015-09-29,Lille,0,1,Nantes,3829492
+0.192,Premier League 2015/2016,2016-01-13,Swansea City,2,4,Sunderland,3754071
+0.193,Ligue 1 2015/2016,2016-04-16,Troyes,2,1,Stade de Reims,3901217
+0.194,Ligue 1 2015/2016,2016-02-13,Stade de Reims,0,1,Bastia,3900635
+0.194,Premier League 2015/2016,2016-03-05,Everton,2,3,West Ham United,3754277
+0.195,Ligue 1 2015/2016,2015-11-08,Olympique de Marseille,0,1,OGC Nice,3900507
+0.195,Ligue 1 2015/2016,2016-02-28,Saint-Étienne,1,2,Stade Malherbe Caen,3901161
+0.196,La Liga 2020/2021,2020-10-17,Getafe,1,0,Barcelona,3773587
+0.196,Serie A 2015/2016,2015-12-20,Inter Milan,1,2,Lazio,3879659
+0.197,La Liga 2015/2016,2016-02-26,Eibar,0,1,Las Palmas,3825786
+0.198,La Liga 2015/2016,2016-05-15,Real Betis,2,1,Getafe,3825876
+0.199,La Liga 2009/2010,2010-02-14,Atlético Madrid,2,1,Barcelona,69237
+0.199,La Liga 2015/2016,2015-12-13,Villarreal,1,0,Real Madrid,3825695
+0.199,La Liga 2015/2016,2016-01-31,Valencia,0,1,Sporting Gijón,3825755
+0.199,Ligue 1 2015/2016,2016-04-01,AS Monaco,1,2,Bordeaux,3901194
+0.2,La Liga 2019/2020,2020-01-25,Valencia,2,0,Barcelona,303400
+0.2,Premier League 2015/2016,2016-01-13,Tottenham Hotspur,0,1,Leicester City,3754065
+0.2,Serie A 2015/2016,2016-04-03,Inter Milan,1,2,Torino,3879801
+0.202,La Liga 2015/2016,2016-02-27,Real Madrid,0,1,Atlético Madrid,3825787
+0.204,La Liga 2015/2016,2015-08-24,Granada,1,3,Eibar,3825570
+0.204,La Liga 2015/2016,2016-02-28,RC Deportivo La Coruña,0,1,Granada,3825792
+0.205,Ligue 1 2015/2016,2015-12-02,Montpellier,0,2,Gazélec Ajaccio,3900536
+0.205,Ligue 1 2015/2016,2016-04-16,Bordeaux,1,3,Angers,3901218
+0.206,Serie A 2015/2016,2015-08-23,Sassuolo,2,1,Napoli,3878546
+0.207,Ligue 1 2015/2016,2016-02-28,Lyon,2,1,Paris Saint-Germain,3901159
+0.207,Premier League 2015/2016,2015-10-03,Chelsea,1,3,Southampton,3753995
+0.207,Serie A 2015/2016,2015-09-27,Inter Milan,1,4,Fiorentina,3879550
+0.207,Serie A 2015/2016,2016-01-24,Sassuolo,0,2,Bologna,3879705
+0.208,Serie A 2015/2016,2016-01-09,Fiorentina,1,3,Lazio,3879677
+0.209,La Liga 2015/2016,2016-02-21,Athletic Club,0,1,Real Sociedad,3825783
+0.21,Premier League 2015/2016,2016-01-23,Manchester United,0,1,Southampton,3754200
+0.213,Serie A 2015/2016,2016-04-17,Hellas Verona,1,2,Frosinone,3879826
+0.214,Ligue 1 2015/2016,2015-11-07,Stade de Reims,1,2,Gazélec Ajaccio,3900506
+0.216,Premier League 2015/2016,2016-03-20,Manchester City,0,1,Manchester United,3754124
+0.217,Premier League 2015/2016,2016-05-15,Newcastle United,5,1,Tottenham Hotspur,3754333
+0.217,Serie A 2015/2016,2015-09-23,Sampdoria,2,1,AS Roma,3879545
+0.217,Serie A 2015/2016,2016-01-10,Torino,0,1,Empoli,3879682
+0.217,Serie A 2015/2016,2016-04-04,Bologna,0,1,Hellas Verona,3879806
+0.219,La Liga 2015/2016,2016-01-03,Granada,2,1,Sevilla,3825717
+0.219,Ligue 1 2015/2016,2015-10-23,Stade Malherbe Caen,0,2,Nantes,3829513
+0.22,Serie A 2015/2016,2015-12-12,Genoa,0,1,Bologna,3879647
+0.221,La Liga 2006/2007,2007-04-22,Villarreal,2,0,Barcelona,69155
+0.221,La Liga 2015/2016,2015-09-20,Sevilla,1,2,Celta Vigo,3825594
+0.221,Ligue 1 2015/2016,2015-10-31,Gazélec Ajaccio,2,0,Bordeaux,3900494
+0.221,Serie A 2015/2016,2016-03-20,Sampdoria,0,1,Chievo,3879792
+0.223,La Liga 2015/2016,2015-10-04,Levante UD,1,0,Villarreal,3825619
+0.224,Ligue 1 2015/2016,2015-12-02,Guingamp,1,2,Stade de Reims,3900538
+0.224,Ligue 1 2015/2016,2016-04-17,Rennes,0,3,Guingamp,3901221
+0.224,Ligue 1 2015/2016,2016-05-07,Nantes,1,2,Stade Malherbe Caen,3901246
+0.226,Premier League 2015/2016,2015-08-29,Stoke City,0,1,West Bromwich Albion,3754007
+0.227,Ligue 1 2015/2016,2016-05-14,Rennes,1,2,Bastia,3901263
+0.229,La Liga 2007/2008,2007-10-20,Villarreal,3,1,Barcelona,68364
+0.23,La Liga 2015/2016,2015-11-07,Celta Vigo,1,5,Valencia,3825654
+0.231,Ligue 1 2015/2016,2015-11-29,Bordeaux,1,4,Stade Malherbe Caen,3900528
+0.232,Ligue 1 2015/2016,2016-03-18,Olympique de Marseille,2,5,Rennes,3901184
+0.233,Premier League 2015/2016,2015-08-15,Southampton,0,3,Everton,3754034
+0.233,Premier League 2015/2016,2015-12-28,Everton,3,4,Stoke City,3754056
+0.233,Premier League 2015/2016,2016-03-06,West Bromwich Albion,1,0,Manchester United,3754081
+0.234,La Liga 2015/2016,2015-11-07,Málaga,0,1,Real Betis,3825657
+0.234,Ligue 1 2015/2016,2015-11-04,OGC Nice,1,2,Nantes,3829522
+0.234,Ligue 1 2021/2022,2022-03-05,OGC Nice,1,0,Paris Saint-Germain,3802805
+0.235,La Liga 2015/2016,2015-09-19,Real Sociedad,2,3,Espanyol,3825592
+0.237,Premier League 2015/2016,2015-12-20,Watford,3,0,Liverpool,3754051
+0.238,La Liga 2015/2016,2015-09-20,Las Palmas,0,1,Rayo Vallecano,3825597
+0.238,La Liga 2015/2016,2015-10-03,Espanyol,1,2,Sporting Gijón,3825615
+0.239,La Liga 2015/2016,2015-09-20,RC Deportivo La Coruña,2,3,Sporting Gijón,3825596
+0.239,La Liga 2015/2016,2015-10-03,Sevilla,2,1,Barcelona,3825617
+0.239,Serie A 2015/2016,2016-05-15,Genoa,1,2,Atalanta,3879876
+0.24,Premier League 2015/2016,2015-08-08,AFC Bournemouth,0,1,Aston Villa,3754128
+0.241,Ligue 1 2015/2016,2016-03-12,Montpellier,0,2,OGC Nice,3901175
+0.241,Premier League 2015/2016,2015-10-24,Norwich City,0,1,West Bromwich Albion,3754133
+0.242,Ligue 1 2015/2016,2015-08-28,Guingamp,2,0,Olympique de Marseille,3829443
+0.242,Premier League 2015/2016,2015-09-26,Tottenham Hotspur,4,1,Manchester City,3754197
+0.243,La Liga 2015/2016,2015-08-30,Getafe,1,2,Granada,3825577
+0.244,La Liga 2008/2009,2009-03-01,Atlético Madrid,4,3,Barcelona,69185
+0.244,La Liga 2015/2016,2015-12-12,Levante UD,1,2,Granada,3825691
+0.244,Premier League 2015/2016,2015-09-12,Everton,3,1,Chelsea,3754336
+0.244,Serie A 2015/2016,2016-04-30,Udinese,1,5,Torino,3879847
+0.245,La Liga 2015/2016,2016-03-02,Málaga,1,2,Valencia,3825799
+0.245,Premier League 2015/2016,2015-10-19,Swansea City,0,1,Stoke City,3754269
+0.245,Premier League 2015/2016,2016-01-12,AFC Bournemouth,1,3,West Ham United,3754021
+0.245,Premier League 2015/2016,2016-03-02,West Ham United,1,0,Tottenham Hotspur,3754349
+0.245,Serie A 2015/2016,2015-11-01,Lazio,1,3,AC Milan,3879599
+0.245,Serie A 2015/2016,2016-04-09,Sassuolo,0,1,Genoa,3879809
+0.247,Premier League 2015/2016,2016-01-02,West Ham United,2,0,Liverpool,3754251
+0.248,La Liga 2015/2016,2015-10-17,Real Betis,1,3,Espanyol,3825626
+0.249,La Liga 2015/2016,2015-08-30,Eibar,2,0,Athletic Club,3825578
+0.249,La Liga 2015/2016,2015-11-08,Sevilla,3,2,Real Madrid,3825661
+0.25,La Liga 2015/2016,2015-10-03,Las Palmas,0,2,Eibar,3825618
+0.25,La Liga 2015/2016,2016-03-03,Espanyol,0,3,Real Betis,3825802
+0.25,Ligue 1 2015/2016,2015-10-17,Toulouse,1,2,Angers,3829507
+0.25,Premier League 2015/2016,2015-10-17,Crystal Palace,1,3,West Ham United,3754067
+0.25,Premier League 2015/2016,2016-02-13,AFC Bournemouth,1,3,Stoke City,3754274
+0.251,Premier League 2015/2016,2015-10-24,West Ham United,2,1,Chelsea,3754288
+0.252,Premier League 2015/2016,2015-10-24,Stoke City,0,2,Watford,3754091
+0.252,Premier League 2015/2016,2016-04-09,Swansea City,1,0,Chelsea,3754116
+0.252,Premier League 2015/2016,2016-05-08,Tottenham Hotspur,1,2,Southampton,3753992
+0.253,La Liga 2007/2008,2008-03-01,Atlético Madrid,4,2,Barcelona,68365
+0.254,1. Bundesliga 2015/2016,2016-02-28,FSV Mainz 05,3,1,Bayer Leverkusen,3890463
+0.254,Ligue 1 2015/2016,2016-02-06,Stade Malherbe Caen,0,2,Stade de Reims,3900620
+0.254,Premier League 2015/2016,2016-01-24,Arsenal,0,1,Chelsea,3754111
+0.254,Serie A 2015/2016,2016-02-14,Udinese,0,1,Bologna,3879743
+0.255,Premier League 2015/2016,2015-11-07,Stoke City,1,0,Chelsea,3754293
+0.256,La Liga 2015/2016,2015-10-18,Villarreal,1,2,Celta Vigo,3825629
+0.256,Premier League 2015/2016,2015-10-31,Chelsea,1,3,Liverpool,3754098
+0.257,La Liga 2006/2007,2007-04-07,Real Zaragoza,1,0,Barcelona,69179
+0.257,La Liga 2015/2016,2015-11-22,Granada,2,0,Athletic Club,3825665
+0.257,La Liga 2015/2016,2015-11-27,Levante UD,0,1,Real Betis,3825670
+0.257,Ligue 1 2015/2016,2016-01-30,Toulouse,1,2,Guingamp,3900603
+0.258,Ligue 1 2015/2016,2016-04-30,Stade de Reims,2,3,Montpellier,3901234
+0.258,Serie A 2015/2016,2016-04-24,Torino,1,3,Sassuolo,3879843
+0.259,1. Bundesliga 2015/2016,2015-12-05,Hertha Berlin,2,1,Bayer Leverkusen,3890390
+0.261,Serie A 2015/2016,2015-10-24,Carpi,1,2,Bologna,3879578
+0.262,La Liga 2015/2016,2016-05-13,Valencia,0,1,Real Sociedad,3825849
+0.264,Serie A 2015/2016,2015-11-29,Chievo,2,3,Udinese,3879631
+0.265,Premier League 2015/2016,2016-02-14,Manchester City,1,2,Tottenham Hotspur,3754147
+0.265,Serie A 2015/2016,2015-08-23,Empoli,1,3,Chievo,3878549
+0.266,Serie A 2015/2016,2015-08-30,Udinese,0,1,Palermo,3878557
+0.267,Ligue 1 2015/2016,2015-08-22,Gazélec Ajaccio,0,2,Angers,3829437
+0.267,Ligue 1 2015/2016,2015-10-18,Rennes,1,4,OGC Nice,3829510
+0.267,Serie A 2015/2016,2015-09-24,Empoli,0,1,Atalanta,3879546
+0.268,La Liga 2015/2016,2015-11-22,Sporting Gijón,0,3,Levante UD,3825668
+0.268,La Liga 2015/2016,2016-04-11,RC Deportivo La Coruña,1,3,Las Palmas,3825863
+0.268,Serie A 2015/2016,2016-03-20,Hellas Verona,1,2,Carpi,3879795
+0.269,La Liga 2020/2021,2020-10-24,Barcelona,1,3,Real Madrid,3773585
+0.269,Ligue 1 2015/2016,2015-10-24,Gazélec Ajaccio,3,1,OGC Nice,3829517
+0.27,Serie A 2015/2016,2015-10-03,Carpi,2,1,Torino,3879558
+0.27,Serie A 2015/2016,2016-04-20,Genoa,1,0,Inter Milan,3879830
+0.271,Ligue 1 2015/2016,2016-04-09,Stade Malherbe Caen,1,2,Lorient,3901205
+0.271,Premier League 2015/2016,2015-12-19,Everton,2,3,Leicester City,3754166
+0.271,Premier League 2015/2016,2015-12-26,Southampton,4,0,Arsenal,3754309
+0.272,Premier League 2015/2016,2016-02-13,Crystal Palace,1,2,Watford,3754039
+0.272,Serie A 2015/2016,2015-09-23,Palermo,0,1,Sassuolo,3879544
+0.273,Ligue 1 2015/2016,2015-12-05,Toulouse,2,3,Lorient,3900544
+0.273,Serie A 2015/2016,2015-08-30,Chievo,4,0,Lazio,3878553
+0.274,Ligue 1 2015/2016,2015-09-12,OGC Nice,0,1,Guingamp,3829459
+0.274,Ligue 1 2015/2016,2016-01-23,Montpellier,1,2,Stade Malherbe Caen,3900592
+0.274,Ligue 1 2015/2016,2016-03-19,Stade de Reims,0,1,Guingamp,3901185
+0.275,Ligue 1 2015/2016,2016-04-03,Nantes,0,3,Lille,3901203
+0.276,Ligue 1 2015/2016,2016-02-07,Bordeaux,1,4,Saint-Étienne,3900627
+0.276,Premier League 2015/2016,2016-03-19,West Bromwich Albion,0,1,Norwich City,3754052
+0.277,La Liga 2015/2016,2016-05-01,Valencia,0,2,Villarreal,3825873
+0.277,Ligue 1 2015/2016,2015-11-20,OGC Nice,3,0,Lyon,3900510
+0.277,Premier League 2015/2016,2015-12-28,West Ham United,2,1,Southampton,3753998
+0.277,Serie A 2015/2016,2016-01-05,Genoa,2,3,Sampdoria,3879666
+0.278,La Liga 2015/2016,2015-09-24,Real Betis,1,2,RC Deportivo La Coruña,3825603
+0.278,La Liga 2015/2016,2016-05-08,Real Sociedad,2,1,Rayo Vallecano,3825861
+0.278,Ligue 1 2015/2016,2016-02-04,Rennes,0,1,Saint-Étienne,3900619
+0.278,Premier League 2015/2016,2015-08-30,Swansea City,2,1,Manchester United,3754221
+0.278,Serie A 2015/2016,2015-09-19,Udinese,1,2,Empoli,3878603
+0.278,Serie A 2015/2016,2015-11-07,Hellas Verona,0,2,Bologna,3879608
+0.279,Ligue 1 2015/2016,2015-09-19,Bastia,1,3,OGC Nice,3829464
+0.28,La Liga 2015/2016,2015-09-14,Rayo Vallecano,1,3,RC Deportivo La Coruña,3825588
+0.28,Serie A 2015/2016,2016-03-06,Frosinone,2,0,Udinese,3879773
+0.28,Serie A 2015/2016,2016-04-20,Udinese,2,1,Fiorentina,3879834
+0.281,Serie A 2015/2016,2015-08-29,Bologna,0,1,Sassuolo,3878550
+0.282,La Liga 2015/2016,2016-01-04,Sporting Gijón,1,2,Getafe,3825722
+0.282,Premier League 2015/2016,2016-05-15,Stoke City,2,1,West Ham United,3754199
+0.283,Ligue 1 2015/2016,2016-02-13,Guingamp,2,4,Bordeaux,3900632
+0.284,Ligue 1 2015/2016,2015-08-16,Stade de Reims,1,0,Olympique de Marseille,3829430
+0.284,Ligue 1 2015/2016,2016-01-30,Angers,3,0,AS Monaco,3900604
+0.284,Premier League 2015/2016,2015-09-19,Aston Villa,0,1,West Bromwich Albion,3754068
+0.285,Serie A 2015/2016,2016-01-10,Atalanta,0,2,Genoa,3879685
+0.287,Premier League 2015/2016,2015-12-12,AFC Bournemouth,2,1,Manchester United,3754162
+0.288,Ligue 1 2015/2016,2016-05-14,Stade de Reims,4,1,Lyon,3901254
+0.288,Premier League 2015/2016,2016-04-16,West Bromwich Albion,0,1,Watford,3754155
+0.288,Serie A 2015/2016,2015-11-02,Palermo,0,1,Empoli,3879605
+0.289,Premier League 2015/2016,2015-11-07,AFC Bournemouth,0,1,Newcastle United,3754238
+0.289,Serie A 2015/2016,2016-01-10,Hellas Verona,0,1,Palermo,3879683
+0.29,La Liga 2015/2016,2015-09-23,Las Palmas,2,0,Sevilla,3825895
+0.29,Ligue 1 2015/2016,2016-01-09,Montpellier,0,1,Bordeaux,3900576
+0.29,Ligue 1 2015/2016,2016-02-27,Toulouse,1,2,Rennes,3901158
+0.29,Premier League 2015/2016,2016-01-17,Liverpool,0,1,Manchester United,3754345
+0.291,La Liga 2015/2016,2015-09-27,Sporting Gijón,1,2,Real Betis,3825610
+0.291,La Liga 2015/2016,2015-10-04,Rayo Vallecano,0,2,Real Betis,3825620
+0.292,Premier League 2015/2016,2015-08-15,West Ham United,1,2,Leicester City,3754203
+0.292,Serie A 2015/2016,2016-04-03,Atalanta,2,1,AC Milan,3879805
+0.292,Serie A 2015/2016,2016-05-15,Lazio,2,4,Fiorentina,3879874
+0.293,Ligue 1 2015/2016,2015-12-20,Gazélec Ajaccio,2,1,Lyon,3900568
+0.294,La Liga 2015/2016,2015-11-21,RC Deportivo La Coruña,2,0,Celta Vigo,3825662
+0.294,Ligue 1 2015/2016,2015-09-12,Troyes,1,3,Stade Malherbe Caen,3829455
+0.294,Serie A 2015/2016,2016-01-10,Bologna,0,1,Chievo,3879680
+0.295,La Liga 2015/2016,2015-09-22,Espanyol,1,0,Valencia,3825599
+0.295,La Liga 2015/2016,2016-02-28,Valencia,0,3,Athletic Club,3825793
+0.296,La Liga 2013/2014,2014-03-23,Real Madrid,3,4,Barcelona,265857
+0.296,La Liga 2016/2017,2017-04-23,Real Madrid,2,3,Barcelona,267569
+0.296,La Liga 2017/2018,2017-12-23,Real Madrid,0,3,Barcelona,9736
+0.296,Ligue 1 2015/2016,2015-12-05,Stade Malherbe Caen,1,2,Lille,3900542
+0.296,Premier League 2015/2016,2015-12-26,Stoke City,2,0,Manchester United,3754014
+0.297,La Liga 2015/2016,2016-02-27,Sporting Gijón,2,4,Espanyol,3825790
+0.298,La Liga 2015/2016,2015-11-28,Las Palmas,0,2,RC Deportivo La Coruña,3825673
+0.298,La Liga 2015/2016,2016-04-17,Málaga,0,1,Athletic Club,3825835
+0.298,Serie A 2015/2016,2015-12-19,Bologna,2,3,Empoli,3879656
+0.299,La Liga 2015/2016,2016-05-01,RC Deportivo La Coruña,0,2,Getafe,3825894
+0.3,La Liga 2015/2016,2015-12-13,Rayo Vallecano,1,2,Málaga,3825696
