@@ -1,5 +1,4 @@
-# SI 507 Capstone — Combined Proposal and Check-in (draft)
-
+# SI 507 Capstone — Combined Proposal and Check-in
 **1. Direction.** I am building a tool for exploring how teams organise their passing in
 football upsets: league matches won by the side the betting market rated less likely to
 win. Match events come from StatsBomb Open Data (https://github.com/statsbomb/open-data).
@@ -29,5 +28,5 @@ total matches in catalog: 1517; upsets (winner p <= 0.30): 239
   West Ham United: 271 completed passes, 14 players, 96 passing links
 ```
 
-**3. Confirmation.** "I have read Part 2 of this page, and I understand what the final
-submission must contain."
+**3. Confirmation.** "I have read the Final Deliverables document, and I understand what
+the final submission must contain."
