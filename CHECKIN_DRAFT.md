@@ -11,9 +11,10 @@ weighted edges. It is compared with a per-player pass-count table, which cannot 
 passed to whom. Networks are built over sliding time windows, so a Streamlit animation can
 show changes around goals and substitutions. **Target grade: A.**
 
-**2. Progress.** Repository: <REPO LINK>. The data loader, the `PassNetwork` class,
-incremental sliding windows, weighted betweenness centrality and 60 passing pytest tests
-are working. Output of `python -m passnet.load --match 3754141`:
+**2. Progress.** Repository: https://github.com/haobosh/SI507_Final_Project. The data
+loader, the `PassNetwork` class, incremental sliding windows, weighted betweenness
+centrality, a Streamlit app with five views (`streamlit run app.py`) and 89 passing pytest
+tests are working. Output of `python -m passnet.load --match 3754141`:
 
 ```
 league                   StatsBomb odds rows  matched  upsets
